@@ -22,6 +22,5 @@
 如果您有任何疑问或建议，请随时通过以下邮箱与我们联系。我们会在收到邮件后的1-3个工作日内回复您。
 
 **联系邮箱：** `[jj20235437@gmail.com]`
-**WeChat: ** `ChrisPual5437`
 ---
 *© 2025 WangKe. All Rights Reserved.*
